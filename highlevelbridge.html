@@ -29,13 +29,13 @@
 
 						<div class="col col-lg-3 col-sm-12 nav-top"> <!-- COL-->
 							<!-- LOGO -->
-							<a href="index.html" class="brand"><img src="images/logo-icon.svg" class="logo">
-							</a>
+							<a href="index.html" class="brand"><img src="images/logo-icon.svg" class="logo" alt=""> </a>
 
-							<button class="hamburger" type="button">
+							<button class="hamburger" type="button" aria-label="Open menu">
 								<span></span>
 								<span></span>
 								<span></span>
+								
 							</button>
 						</div> <!-- COL END -->
 
@@ -60,10 +60,12 @@
 				</div> <!-- CONTAINER CLOSE -->
 			</nav>
 
+			<main>
+
 			<!-- HERO -->
 			<section class="hero hero-bridge">
 				<div class="overlay"></div>
-				<div class="container above">
+				<div class="container-full above">
 					<div class="row">
 						<div class="col col-lg-8 col-sm-12">
 							<p class="label">Edmonton’s signature streetcar experience</p>
@@ -77,65 +79,59 @@
 			<!-- FACT BAR -->
 			<section class="fact-bar">
 				<div class="container">
-					<div class="row">
+					<div class="row row-gap-24">
 						<div class="col col-lg-4 col-sm-12">
-							<p class="fact-title">Season</p>
-							<p class="fact-text">May 15–Oct 12, 2026</p>
+							<div class="fact">
+								<p class="fact-title">Season</p>
+								<p class="fact-text">May 15–Oct 12, 2026</p>
+							</div>
 						</div>
 						<div class="col col-lg-4 col-sm-12">
-							<p class="fact-title">Journey</p>
-							<p class="fact-text">Whyte Avenue to downtown</p>
+							<div class="fact">
+								<p class="fact-title">Journey</p>
+								<p class="fact-text">Whyte Avenue to downtown</p>
+							</div>
 						</div>
 						<div class="col col-lg-4 col-sm-12">
-							<p class="fact-title">Tickets</p>
-							<p class="fact-text">Purchased from the conductor</p>
+							<div class="fact">
+								<p class="fact-title">Tickets</p>
+								<p class="fact-text">Purchased from the conductor</p>
+							</div>
 						</div>
 					</div>
 				</div>
 			</section>
 
 			<!-- THE ROUTE -->
-			<section class="section-padding">
+			<section class="section-padding pad-md">
 				<div class="container">
-					<div class="row">
-						<div class="col col-lg-5 col-sm-12">
+					<div class="row row-gap-48">
+						<div class="col col-route col-sm-12">
 							<p class="label">The route</p>
-							<h3>Four stops. Countless views.</h3>
-							<p>Stop over along the route and use the return portion of your round-trip ticket on any scheduled departure, even on another operating date.</p>
+							<h2>Four stops. Countless views.</h2>
+							<p class="route-text">Stop over along the route and use the return portion of your round-trip ticket on any scheduled departure, even on another operating date.</p>
 						</div>
 
-						<div class="col col-lg-7 col-sm-12">
-							<!-- STOP 1 -->
+						<div class="col col-sm-12">
 							<div class="stop">
-								<div class="row row-align-center">
-									<div class="col col-lg-1 col-sm-2"><p class="stop-number">01</p></div>
-									<div class="col col-lg-5 col-sm-10"><h4>Whyte Avenue</h4></div>
-									<div class="col col-lg-6 col-sm-12"><p>Begin near the heart of Old Strathcona and the farmers’ market.</p></div>
-								</div>
+								<p class="stop-number">01</p>
+								<h3>Whyte Avenue</h3>
+								<p class="stop-desc">Begin near the heart of Old Strathcona and the farmers’ market.</p>
 							</div>
-							<!-- STOP 2 -->
 							<div class="stop">
-								<div class="row row-align-center">
-									<div class="col col-lg-1 col-sm-2"><p class="stop-number">02</p></div>
-									<div class="col col-lg-5 col-sm-10"><h4>Strathcona Barn &amp; Museum</h4></div>
-									<div class="col col-lg-6 col-sm-12"><p>Visit the society’s streetcar museum and see where the fleet is cared for.</p></div>
-								</div>
+								<p class="stop-number">02</p>
+								<h3>Strathcona Barn &amp; Museum</h3>
+								<p class="stop-desc">Visit the society’s streetcar museum and see where the fleet is cared for.</p>
 							</div>
-							<!-- STOP 3 -->
 							<div class="stop">
-								<div class="row row-align-center">
-									<div class="col col-lg-1 col-sm-2"><p class="stop-number">03</p></div>
-									<div class="col col-lg-5 col-sm-10"><h4>Government Centre</h4></div>
-									<div class="col col-lg-6 col-sm-12"><p>Step off near the Legislature grounds and river valley trails.</p></div>
-								</div>
+								<p class="stop-number">03</p>
+								<h3>Government Centre</h3>
+								<p class="stop-desc">Step off near the Legislature grounds and river valley trails.</p>
 							</div>
-							<!-- STOP 4 -->
 							<div class="stop">
-								<div class="row row-align-center">
-									<div class="col col-lg-1 col-sm-2"><p class="stop-number">04</p></div>
-									<div class="col col-lg-5 col-sm-10"><h4>Jasper Plaza</h4></div>
-									<div class="col col-lg-6 col-sm-12"><p>Arrive downtown less than a block from Jasper Avenue.</p></div>
-								</div>
+								<p class="stop-number">04</p>
+								<h3>Jasper Plaza</h3>
+								<p class="stop-desc">Arrive downtown less than a block from Jasper Avenue.</p>
 							</div>
 						</div>
 					</div>
@@ -143,25 +139,25 @@
 			</section>
 
 			<!-- GOOD TO KNOW -->
-			<section class="section-padding background-teal">
+			<section class="good-to-know background-teal">
 				<div class="container">
-					<div class="row">
+					<div class="row row-gap-32">
 						<!-- CARD 1 -->
 						<div class="col col-lg-4 col-sm-12 u-text-center">
-							<img src="images/tram-icon.svg" class="icon">
-							<h4 class="text-gold">When to ride</h4>
+							<div class="icon-box"><img src="images/tram-icon.svg" class="icon" alt=""></div>
+							<h2 class="text-gold">When to ride</h2>
 							<p class="light-text">Regular service runs Thursday through Monday until Labour Day, then Friday through Sunday through Thanksgiving Monday.</p>
 						</div>
 						<!-- CARD 2 -->
 						<div class="col col-lg-4 col-sm-12 u-text-center">
-							<img src="images/car-icon.svg" class="icon">
-							<h4 class="text-gold">Where to park</h4>
+							<div class="icon-box"><img src="images/car-icon.svg" class="icon" alt=""></div>
+							<h2 class="text-gold">Where to park</h2>
 							<p class="light-text">Paid parking options are available near Strathcona, Whyte Avenue, Government Centre, and Jasper Plaza stops.</p>
 						</div>
 						<!-- CARD 3 -->
 						<div class="col col-lg-4 col-sm-12 u-text-center">
-							<img src="images/ticket-icon.svg" class="icon">
-							<h4 class="text-gold">Before boarding</h4>
+							<div class="icon-box"><img src="images/ticket-icon.svg" class="icon" alt=""></div>
+							<h2 class="text-gold">Before boarding</h2>
 							<p class="light-text">Service is first come, first served. Streetcar availability can change due to maintenance and operations.</p>
 						</div>
 					</div>
@@ -169,65 +165,70 @@
 			</section>
 
 			<!-- CALL TO ACTION -->
-			<section class="section-padding">
+			<section class="section-padding pad-sm">
 				<div class="container">
 					<div class="cta-box">
 						<div class="row row-align-center">
 							<div class="col col-lg-9 col-sm-12">
-								<h3>Ready to cross the river?</h3>
+								<h2>Ready to cross the river?</h2>
 								<p>Check the operating calendar and choose the best day for your streetcar adventure.</p>
 							</div>
 							<div class="col col-lg-3 col-sm-12 u-text-right">
-								<a class="button" href="#">View The Schedule</a>
+								<a class="button arrow" href="#">View The Schedule</a>
 							</div>
 						</div>
 					</div>
 				</div>
 			</section>
 
+			</main>
+
 			<!-- FOOTER -->
 			<footer>
 				<div class="container"><!-- CONTAINER -->
 					<div class="row"> <!-- ROW -->
 
-						<div class="col col-lg-6 u-sm-none"><!-- COLUMN 1 -->
+						<div class="col col-footer-brand col-sm-12 u-sm-none"><!-- COLUMN 1 -->
 							<div class="footer-left"> <!-- WRAP -->
-								<a href="index.html" class="brand"><img src="images/footer-logo.svg" class="logo"> 
-								</a>
-								<p>Operated by the Edmonton Radial Railway Society,<br>preserving and sharing Edmonton’s streetcar history.</p>
-
-								<div class="row row-align-center copyright"> <!-- COPYRIGHT -->
-									<p>© Edmonton Radial Railway Society</p>
-									<p>Edmonton, Alberta, Canada</p>
-								</div> <!-- COPYRIGHT END -->
+								<a href="index.html" class="brand"><img src="images/footer-logo.svg" class="logo" alt=""></a>
+								<p class="footer-about">Operated by the Edmonton Radial Railway Society, preserving and sharing Edmonton’s streetcar history.</p>
 							</div><!-- WRAP END -->
 						</div><!-- column 1 ends -->
 
-						<div class="col col-lg-3 col-sm-12"><!-- COLUMN 2 -->
-							<h2 class="footer-header">Questions?</h2>
-							<p>780-437-7721</p>
-							<p>info@edmontonstreetcars.ca</p>
-						</div><!-- column 2 ends -->
-
-						<div class="col col-lg-3 col-sm-12"><!-- COLUMN 3 -->
-							<h2 class="footer-header">Quick Links</h2>
+						<div class="col col-footer col-sm-12"><!-- COLUMN 2 -->
+							<h2 class="footer-header">Plan a Visit</h2>
 							<ul class="footer-links">
 								<li><a href="highlevelbridge.html">High Level Bridge</a></li>
+								<li><a href="#">Schedule</a></li>
 								<li><a href="fares.html">Fares</a></li>
-								<li><a href="history.html">Our History</a></li>
+							</ul>
+						</div><!-- column 2 ends -->
+
+						<div class="col col-footer col-sm-12"><!-- COLUMN 3 -->
+							<h2 class="footer-header">Quick Links</h2>
+							<ul class="footer-links">
+								<li><a href="history.html">Our history</a></li>
 								<li><a href="#">Events</a></li>
+								<li><a href="#">Accessibility</a></li>
 							</ul>
 						</div><!-- column 3 ends -->
 
-						<!-- MOBILE COPYRIGHT -->
-						<div class="col col-sm-12 footer-bottom">
-							<div class="row row-align-center">
-								<p>© Edmonton Radial Railway Society</p>
-								<p>Edmonton, Alberta, Canada</p>
-							</div>
-						</div>
+						<div class="col col-footer col-sm-12"><!-- COLUMN 4 -->
+							<h2 class="footer-header">Questions?</h2>
+							<ul class="footer-links">
+								<li><a href="tel:7804377721">780-437-7721</a></li>
+								<li><a href="mailto:info@edmontonstreetcars.ca">info@edmontonstreetcars.ca</a></li>
+							</ul>
+						</div><!-- column 4 ends -->
 
 					</div> <!-- ROW ENDS -->
+
+					<!-- COPYRIGHT -->
+					<div class="footer-bottom">
+						<p>© Edmonton Radial Railway Society</p>
+						<p>Edmonton, Alberta, Canada</p>
+					</div>
+
 				</div><!-- container ends -->
 			</footer>
 

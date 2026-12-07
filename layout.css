@@ -3,8 +3,8 @@
 /* -- CONTAINERS -- */
 .container {
 	display: block;
-	width: 88%;
-	max-width: 1400px;
+	width: calc(100% - 96px);
+	max-width: 1416px;
 	margin: 0 auto;
 
 }
@@ -135,6 +135,10 @@
 
 @media screen and (max-width: 478px){
 
+	.container {
+		width: 88%;
+	}
+
 	.col-sm-1 {
 		flex: 0 0 8.33%;
 		max-width: 8.33%;
@@ -197,4 +201,57 @@
 	}
 
 
+}
+
+/* -- CUSTOM GUTTERS (tighter or wider gaps between columns) -- */
+.row-gap-16 { margin: 0 -8px; }
+.row-gap-16 > .col { padding: 0 8px; }
+
+.row-gap-20 { margin: 0 -10px; }
+.row-gap-20 > .col { padding: 0 10px; }
+
+.row-gap-24 { margin: 0 -12px; }
+.row-gap-24 > .col { padding: 0 12px; }
+
+.row-gap-32 { margin: 0 -16px; }
+.row-gap-32 > .col { padding: 0 16px; }
+
+.row-gap-48 { margin: 0 -24px; }
+.row-gap-48 > .col { padding: 0 24px; }
+
+/* -- CUSTOM COLUMN WIDTHS (only on larger screens) -- */
+@media screen and (min-width: 479px) {
+
+	.col-wide {
+		flex: 0 0 62%;
+		max-width: 62%;
+	}
+
+	.col-route {
+		flex: 0 0 36.3%;
+		max-width: 36.3%;
+	}
+
+	.col-footer-brand {
+		flex: 0 0 34.8%;
+		max-width: 34.8%;
+	}
+
+	.col-footer {
+		flex: 0 0 20.3%;
+		max-width: 20.3%;
+	}
+}
+
+@media screen and (min-width: 479px) {
+
+	.col-tabs {
+		flex: 0 0 29.6%;
+		max-width: 29.6%;
+	}
+
+	.col-photo {
+		flex: 0 0 31.2%;
+		max-width: 31.2%;
+	}
 }

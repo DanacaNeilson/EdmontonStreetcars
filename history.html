@@ -29,10 +29,9 @@
 
 						<div class="col col-lg-3 col-sm-12 nav-top"> <!-- COL-->
 							<!-- LOGO -->
-							<a href="index.html" class="brand"><img src="images/logo-icon.svg" class="logo"> 
-							</a>
+							<a href="index.html" class="brand"><img src="images/logo-icon.svg" class="logo" alt=""> </a>
 
-							<button class="hamburger" type="button">
+							<button class="hamburger" type="button" aria-label="Open menu">
 								<span></span>
 								<span></span>
 								<span></span>
@@ -60,10 +59,12 @@
 				</div> <!-- CONTAINER CLOSE -->
 			</nav>
 
+			<main>
+
 			<!-- HERO -->
 			<section class="hero hero-history">
 				<div class="overlay"></div>
-				<div class="container above">
+				<div class="container-full above">
 					<div class="row">
 						<div class="col col-lg-8 col-sm-12">
 							<p class="label">Learn</p>
@@ -75,11 +76,11 @@
 			</section>
 
 			<!-- OVERVIEW -->
-			<section class="section-padding">
+			<section class="section-padding pad-history">
 				<div class="container">
-					<div class="row">
+					<div class="row row-gap-24">
 						<!-- MENU -->
-						<div class="col col-lg-3 col-sm-12">
+						<div class="col col-tabs col-sm-12">
 							<ul class="tabs">
 								<li><a href="#" class="active">Overview</a></li>
 								<li><a href="#">Timeline</a></li>
@@ -89,132 +90,137 @@
 						</div>
 
 						<!-- TIMELINE -->
-						<div class="col col-lg-5 col-sm-12">
+						<div class="col col-sm-12">
 							<div class="event">
 								<p class="event-year">1908</p>
-								<h4>A city begins to move</h4>
+								<h2>A city begins to move</h2>
 								<p>Edmonton’s electric streetcar system began service, connecting growing neighbourhoods and reshaping how residents experienced the city.</p>
 							</div>
-							<div class="event">
+							<div class="event event-2">
 								<p class="event-year">1951</p>
-								<h4>The original era ends</h4>
+								<h2>The original era ends</h2>
 								<p>After more than four decades of service, Edmonton’s original streetcar network made its final run as buses became the city’s primary transit mode.</p>
 							</div>
-							<div class="event">
+							<div class="event event-3">
 								<p class="event-year">1980</p>
-								<h4>Preservation takes hold</h4>
+								<h2>Preservation takes hold</h2>
 								<p>The Edmonton Radial Railway Society was formed by volunteers committed to restoring historic cars and keeping Edmonton’s streetcar story alive.</p>
-								<a class="link" href="#">Continue exploring</a>
+								<a class="link arrow" href="#">Continue exploring</a>
 							</div>
 						</div>
 
 						<!-- PHOTO -->
-						<div class="col col-lg-4 col-sm-12">
-							<img src="images/our-history-overview.jpeg" class="img-full">
+						<div class="col col-photo col-sm-12">
+							<img src="images/our-history-overview.webp" class="history-photo" alt="A vintage streetcar numbered 6 in sepia tones">
 						</div>
 					</div>
 				</div>
 			</section>
 
 			<!-- COLLECTION -->
-			<section class="section-padding background-white">
+			<section class="section-padding pad-collection background-white">
 				<div class="container">
 					<p class="label">Explore the collection</p>
-					<h3>History you can still experience</h3>
+					<h2 class="collection-title">History you can still experience</h2>
 
-					<div class="row">
+					<div class="row row-gap-20">
 						<!-- CARD 1 -->
-						<div class="col col-lg-3 col-sm-12">
-							<img src="images/history-card1.jpeg" class="collection-img">
-							<h4>The streetcar fleet</h4>
+						<div class="col col-lg-3 col-sm-12 collection">
+							<img src="images/history-card1.webp" class="collection-img" alt="A red and yellow preserved streetcar passing a stone building">
+							<h3>The streetcar fleet</h3>
 							<p>Meet the cars preserved from Edmonton and cities around the world.</p>
-							<a class="link" href="#">Learn more</a>
+							<a class="link arrow" href="#">Learn more</a>
 						</div>
 						<!-- CARD 2 -->
-						<div class="col col-lg-3 col-sm-12">
-							<img src="images/history-card2.jpeg" class="collection-img">
-							<h4>Strathcona museum</h4>
+						<div class="col col-lg-3 col-sm-12 collection">
+							<img src="images/history-card2.webp" class="collection-img" alt="A yellow streetcar on a city street beside tall buildings">
+							<h3>Strathcona museum</h3>
 							<p>See artifacts, photographs, and stories beside the working streetcar barn.</p>
-							<a class="link" href="#">Learn more</a>
+							<a class="link arrow" href="#">Learn more</a>
 						</div>
 						<!-- CARD 3 -->
-						<div class="col col-lg-3 col-sm-12">
-							<img src="images/history-card3.jpeg" class="collection-img">
-							<h4>High Level Bridge</h4>
+						<div class="col col-lg-3 col-sm-12 collection">
+							<img src="images/history-card3.webp" class="collection-img" alt="A red streetcar travelling along a tree-lined track in autumn">
+							<h3>High Level Bridge</h3>
 							<p>Discover how former railway track became one of Edmonton’s signature experiences.</p>
-							<a class="link" href="highlevelbridge.html">Learn more</a>
+							<a class="link arrow" href="highlevelbridge.html">Learn more</a>
 						</div>
 						<!-- CARD 4 -->
-						<div class="col col-lg-3 col-sm-12">
-							<img src="images/history-card4.jpeg" class="collection-img">
-							<h4>Fort Edmonton Park</h4>
+						<div class="col col-lg-3 col-sm-12 collection">
+							<img src="images/history-card4.webp" class="collection-img" alt="Two maroon streetcars parked side by side">
+							<h3>Fort Edmonton Park</h3>
 							<p>Experience streetcars in the setting of Edmonton’s reconstructed historic streets.</p>
-							<a class="link" href="#">Learn more</a>
+							<a class="link arrow" href="#">Learn more</a>
 						</div>
 					</div>
 				</div>
 			</section>
 
 			<!-- CALL TO ACTION -->
-			<section class="section-padding">
+			<section class="section-padding pad-cta">
 				<div class="container">
 					<div class="cta-box">
 						<div class="row row-align-center">
 							<div class="col col-lg-9 col-sm-12">
-								<h3>Help keep history moving</h3>
+								<h2>Help keep history moving</h2>
 								<p>The Edmonton Radial Railway Society is powered by volunteers who restore, operate, and share these remarkable streetcars.</p>
 							</div>
 							<div class="col col-lg-3 col-sm-12 u-text-right">
-								<a class="button" href="highlevelbridge.html">Plan Your Visit</a>
+								<a class="button arrow" href="highlevelbridge.html">Plan Your Visit</a>
 							</div>
 						</div>
 					</div>
 				</div>
 			</section>
 
+			</main>
+
 			<!-- FOOTER -->
 			<footer>
 				<div class="container"><!-- CONTAINER -->
 					<div class="row"> <!-- ROW -->
 
-						<div class="col col-lg-6 u-sm-none"><!-- COLUMN 1 -->
+						<div class="col col-footer-brand col-sm-12 u-sm-none"><!-- COLUMN 1 -->
 							<div class="footer-left"> <!-- WRAP -->
-								<a href="index.html" class="brand"><img src="images/footer-logo.svg" class="logo"> 
-								</a>
-								<p>Operated by the Edmonton Radial Railway Society,<br>preserving and sharing Edmonton’s streetcar history.</p>
-
-								<div class="row row-align-center copyright"> <!-- COPYRIGHT -->
-									<p>© Edmonton Radial Railway Society</p>
-									<p>Edmonton, Alberta, Canada</p>
-								</div> <!-- COPYRIGHT END -->
+								<a href="index.html" class="brand"><img src="images/footer-logo.svg" class="logo" alt=""> </a>
+								<p class="footer-about">Operated by the Edmonton Radial Railway Society, preserving and sharing Edmonton’s streetcar history.</p>
 							</div><!-- WRAP END -->
 						</div><!-- column 1 ends -->
 
-						<div class="col col-lg-3 col-sm-12"><!-- COLUMN 2 -->
-							<h2 class="footer-header">Questions?</h2>
-							<p>780-437-7721</p>
-							<p>info@edmontonstreetcars.ca</p>
-						</div><!-- column 2 ends -->
-
-						<div class="col col-lg-3 col-sm-12"><!-- COLUMN 3 -->
-							<h2 class="footer-header">Quick Links</h2>
+						<div class="col col-footer col-sm-12"><!-- COLUMN 2 -->
+							<h2 class="footer-header">Plan a Visit</h2>
 							<ul class="footer-links">
 								<li><a href="highlevelbridge.html">High Level Bridge</a></li>
+								<li><a href="#">Schedule</a></li>
 								<li><a href="fares.html">Fares</a></li>
-								<li><a href="history.html">Our History</a></li>
+							</ul>
+						</div><!-- column 2 ends -->
+
+						<div class="col col-footer col-sm-12"><!-- COLUMN 3 -->
+							<h2 class="footer-header">Quick Links</h2>
+							<ul class="footer-links">
+								<li><a href="history.html">Our history</a></li>
 								<li><a href="#">Events</a></li>
+								<li><a href="#">Accessibility</a></li>
 							</ul>
 						</div><!-- column 3 ends -->
 
-						<!-- MOBILE COPYRIGHT -->
-						<div class="col col-sm-12 footer-bottom">
-							<div class="row row-align-center">
-								<p>© Edmonton Radial Railway Society</p>
-								<p>Edmonton, Alberta, Canada</p>
-							</div>
-						</div>
+						<div class="col col-footer col-sm-12"><!-- COLUMN 4 -->
+							<h2 class="footer-header">Questions?</h2>
+							<ul class="footer-links">
+								<li><a href="tel:7804377721">780-437-7721</a></li>
+								<li><a href="mailto:info@edmontonstreetcars.ca">info@edmontonstreetcars.ca</a></li>
+							</ul>
+						</div><!-- column 4 ends -->
 
 					</div> <!-- ROW ENDS -->
+
+					<!-- COPYRIGHT -->
+					<div class="footer-bottom">
+						<p>© Edmonton Radial Railway Society</p>
+						<p>Edmonton, Alberta, Canada</p>
+					</div>
+
 				</div><!-- container ends -->
 			</footer>
 

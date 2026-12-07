@@ -29,9 +29,9 @@
 
 						<div class="col col-lg-3 col-sm-12 nav-top"> <!-- COL-->
 							<!-- LOGO -->
-							<a href="index.html" class="brand"><img src="images/logo-icon.svg" class="logo"> </a>
+							<a href="index.html" class="brand"><img src="images/logo-icon.svg" class="logo" alt=""> </a>
 
-							<button class="hamburger" type="button">
+							<button class="hamburger" type="button" aria-label="Open menu">
 								<span></span>
 								<span></span>
 								<span></span>
@@ -59,10 +59,12 @@
 				</div> <!-- CONTAINER CLOSE -->
 			</nav>
 
+			<main>
+
 			<!-- HERO -->
 			<section class="hero hero-fares">
 				<div class="overlay"></div>
-				<div class="container above">
+				<div class="container-full above">
 					<div class="row">
 						<div class="col col-lg-8 col-sm-12">
 							<p class="label">Simple, flexible ticketing</p>
@@ -74,14 +76,14 @@
 			</section>
 
 			<!-- FARE CARDS -->
-			<section class="section-padding">
+			<section class="section-padding pad-fares">
 				<div class="container">
-					<p class="label">2026 High Level Bridge fares</p>
+					<h2 class="label label-lg">2026 High Level Bridge fares</h2>
 
-					<div class="row">
+					<div class="row row-gap-16">
 						<div class="col col-lg-4 col-sm-12">
 							<div class="fare-card">
-								<h4>Age 6 and over</h4>
+								<h3>Age 6 and over</h3>
 								<p class="fare-price">$10</p>
 								<p>Round trip</p>
 								<p class="fare-note">$5 one way</p>
@@ -89,7 +91,7 @@
 						</div>
 						<div class="col col-lg-4 col-sm-12">
 							<div class="fare-card fare-card-gold">
-								<h4>Age 5 and under</h4>
+								<h3>Age 5 and under</h3>
 								<p class="fare-price">Free</p>
 								<p>Non-field trips</p>
 								<p class="fare-note">Ride with an adult</p>
@@ -97,7 +99,7 @@
 						</div>
 						<div class="col col-lg-4 col-sm-12">
 							<div class="fare-card">
-								<h4>Family</h4>
+								<h3>Family</h3>
 								<p class="fare-price">$30</p>
 								<p>Round trip</p>
 								<p class="fare-note">Up to five people</p>
@@ -105,29 +107,29 @@
 						</div>
 					</div>
 
-					<p>Family fare covers up to five people, with a maximum of two adults aged 18+ and up to three children under 18. Day cares, preschools, and field trips are not eligible for this rate.</p>
+					<p class="fare-caption">Family fare covers up to five people, with a maximum of two adults aged 18+ and up to three children under 18. Day cares, preschools, and field trips are not eligible for this rate.</p>
 				</div>
 			</section>
 
 			<!-- HOW IT WORKS -->
-			<section class="section-padding background-white">
+			<section class="section-padding pad-how background-white">
 				<div class="container">
-					<div class="row">
+					<div class="row row-gap-48">
 						<div class="col col-lg-6 col-sm-12">
 							<p class="label">How it works</p>
-							<h3>Board first. Pay your conductor.</h3>
+							<h2>Board first. Pay your conductor.</h2>
 						</div>
 						<div class="col col-lg-6 col-sm-12">
 							<div class="item">
-								<h4>Payment options</h4>
+								<h3>Payment options</h3>
 								<p>Cash, debit, credit, and mobile payments are accepted.</p>
 							</div>
 							<div class="item">
-								<h4>Advance sales</h4>
+								<h3>Advance sales</h3>
 								<p>Tickets and seats cannot be purchased or reserved in advance. Boarding is first come, first served.</p>
 							</div>
 							<div class="item">
-								<h4>Stop-overs</h4>
+								<h3>Stop-overs</h3>
 								<p>Stop-overs are welcome. Your return ride may be taken at any scheduled time during the season.</p>
 							</div>
 						</div>
@@ -136,64 +138,70 @@
 			</section>
 
 			<!-- CALL TO ACTION -->
-			<section class="section-padding">
+			<section class="section-padding pad-cta-lg">
 				<div class="container">
 					<div class="cta-box">
 						<div class="row row-align-center">
 							<div class="col col-lg-9 col-sm-12">
-								<h3>Know when to go</h3>
+								<h2>Know when to go</h2>
 								<p>See operating days, departure patterns, and seasonal service information.</p>
 							</div>
 							<div class="col col-lg-3 col-sm-12 u-text-right">
-								<a class="button" href="#">View Schedule</a>
+								<a class="button arrow" href="#">View Schedule</a>
 							</div>
 						</div>
 					</div>
 				</div>
 			</section>
 
+			</main>
+
 			<!-- FOOTER -->
 			<footer>
 				<div class="container"><!-- CONTAINER -->
 					<div class="row"> <!-- ROW -->
 
-						<div class="col col-lg-6 u-sm-none"><!-- COLUMN 1 -->
+						<div class="col col-footer-brand col-sm-12 u-sm-none"><!-- COLUMN 1 -->
 							<div class="footer-left"> <!-- WRAP -->
-								<a href="index.html" class="brand"><img src="images/footer-logo.svg" class="logo"> </a>
-								<p>Operated by the Edmonton Radial Railway Society,<br>preserving and sharing Edmonton’s streetcar history.</p>
-
-								<div class="row row-align-center copyright"> <!-- COPYRIGHT -->
-									<p>© Edmonton Radial Railway Society</p>
-									<p>Edmonton, Alberta, Canada</p>
-								</div> <!-- COPYRIGHT END -->
+								<a href="index.html" class="brand"><img src="images/footer-logo.svg" class="logo" alt=""> </a>
+								<p class="footer-about">Operated by the Edmonton Radial Railway Society, preserving and sharing Edmonton’s streetcar history.</p>
 							</div><!-- WRAP END -->
 						</div><!-- column 1 ends -->
 
-						<div class="col col-lg-3 col-sm-12"><!-- COLUMN 2 -->
-							<h2 class="footer-header">Questions?</h2>
-							<p>780-437-7721</p>
-							<p>info@edmontonstreetcars.ca</p>
-						</div><!-- column 2 ends -->
-
-						<div class="col col-lg-3 col-sm-12"><!-- COLUMN 3 -->
-							<h2 class="footer-header">Quick Links</h2>
+						<div class="col col-footer col-sm-12"><!-- COLUMN 2 -->
+							<h2 class="footer-header">Plan a Visit</h2>
 							<ul class="footer-links">
 								<li><a href="highlevelbridge.html">High Level Bridge</a></li>
+								<li><a href="#">Schedule</a></li>
 								<li><a href="fares.html">Fares</a></li>
-								<li><a href="history.html">Our History</a></li>
+							</ul>
+						</div><!-- column 2 ends -->
+
+						<div class="col col-footer col-sm-12"><!-- COLUMN 3 -->
+							<h2 class="footer-header">Quick Links</h2>
+							<ul class="footer-links">
+								<li><a href="history.html">Our history</a></li>
 								<li><a href="#">Events</a></li>
+								<li><a href="#">Accessibility</a></li>
 							</ul>
 						</div><!-- column 3 ends -->
 
-						<!-- MOBILE COPYRIGHT -->
-						<div class="col col-sm-12 footer-bottom">
-							<div class="row row-align-center">
-								<p>© Edmonton Radial Railway Society</p>
-								<p>Edmonton, Alberta, Canada</p>
-							</div>
-						</div>
+						<div class="col col-footer col-sm-12"><!-- COLUMN 4 -->
+							<h2 class="footer-header">Questions?</h2>
+							<ul class="footer-links">
+								<li><a href="tel:7804377721">780-437-7721</a></li>
+								<li><a href="mailto:info@edmontonstreetcars.ca">info@edmontonstreetcars.ca</a></li>
+							</ul>
+						</div><!-- column 4 ends -->
 
 					</div> <!-- ROW ENDS -->
+
+					<!-- COPYRIGHT -->
+					<div class="footer-bottom">
+						<p>© Edmonton Radial Railway Society</p>
+						<p>Edmonton, Alberta, Canada</p>
+					</div>
+
 				</div><!-- container ends -->
 			</footer>
 
