@@ -1,6 +1,13 @@
 
 
+
+
+
+
+
+
 /* -- CONTAINERS -- */
+
 .container {
 	display: block;
 	width: calc(100% - 96px);
@@ -130,8 +137,7 @@
 }
 
 
-
-/* -- MOBILE DEVICE--*/
+/* -- MEDIA --*/
 
 @media screen and (max-width: 478px){
 
@@ -203,7 +209,7 @@
 
 }
 
-/* -- CUSTOM GUTTERS (tighter or wider gaps between columns) -- */
+/* -- CUSTOM GUTTERS (changes tighter or wider gaps between columns) -- */
 .row-gap-16 { margin: 0 -8px; }
 .row-gap-16 > .col { padding: 0 8px; }
 
@@ -219,39 +225,3 @@
 .row-gap-48 { margin: 0 -24px; }
 .row-gap-48 > .col { padding: 0 24px; }
 
-/* -- CUSTOM COLUMN WIDTHS (only on larger screens) -- */
-@media screen and (min-width: 479px) {
-
-	.col-wide {
-		flex: 0 0 62%;
-		max-width: 62%;
-	}
-
-	.col-route {
-		flex: 0 0 36.3%;
-		max-width: 36.3%;
-	}
-
-	.col-footer-brand {
-		flex: 0 0 34.8%;
-		max-width: 34.8%;
-	}
-
-	.col-footer {
-		flex: 0 0 20.3%;
-		max-width: 20.3%;
-	}
-}
-
-@media screen and (min-width: 479px) {
-
-	.col-tabs {
-		flex: 0 0 29.6%;
-		max-width: 29.6%;
-	}
-
-	.col-photo {
-		flex: 0 0 31.2%;
-		max-width: 31.2%;
-	}
-}
